@@ -1,29 +1,31 @@
 # AI Skills Pack — Complete Package
 
-A collection of agent skills intended for **Muse AI, Claude, ChatGPT, and other AI agents**.
+**3,328 AI agent skills for Muse AI, Claude, ChatGPT, and other AI assistants.**
+
+**Publisher and maintainer:** [Muhammad Sheraz (@sherazkhanbaloch)](https://github.com/sherazkhanbaloch). Original third-party authors retain their own copyrights and licenses.
+
+## Discover and install
+
+This is a cross-agent library of reusable `SKILL.md` instructions, scripts, references and assets for automation, coding, SEO, research, marketing, content, design and other workflows.
+
+Read the [complete installation guide](INSTALL.md) for Claude, ChatGPT, Muse AI and custom agents.
+
+```bash
+git clone https://github.com/sherazkhanbaloch/AI-Skills-Pack-Complete-Package.git
+```
+
+Cloning a repository does **not** automatically install its skills into an AI agent. Import selected, validated skills using the platform's supported method.
 
 ## Publication status
 
-**This repository currently contains setup documentation, not the full skills source tree.** The uploaded pack has been prepared as a separate downloadable archive; importing that archive into the repository remains to be completed.
+**The full 3,328-skill source archive is prepared but not yet committed to this GitHub repository.** The complete prepared archive, alphabetic catalog and JSON manifest are available separately in the originating ChatGPT conversation. This README must not be interpreted as a completed source upload.
 
-## Prepared pack
+## Compatibility and safety
 
-- 3,328 skill entrypoints (`SKILL.md`)
-- 9,191 retained files
-- 32 temporary or generated files excluded
-- 62 skills lacking YAML frontmatter and requiring possible adaptation
-- Alphabetic catalog and machine-readable manifest included in the prepared archive
+Some skills require platform-specific metadata, tools or permissions; 62 skill entrypoints in the prepared archive lack standard YAML frontmatter. Review all scripts, credentials and licenses before enabling or redistributing.
 
-## Installation
+## SEO topics
 
-Skills are not universally interchangeable or automatically installed by cloning a GitHub repository. Read the selected skill's `SKILL.md`, inspect any scripts and dependencies, and follow platform-supported import mechanisms.
+ai-skills · agent-skills · claude-skills · chatgpt-skills · muse-ai · ai-agents · agentic-ai · ai-automation · developer-tools · prompt-engineering · ai-workflows
 
-- **Claude:** Install compatible skill folders through the product's supported Skills system.
-- **ChatGPT:** Import individually validated skill packages where supported.
-- **Muse AI and other agents:** Use an adapter that reads skill instructions, checks tool requirements and permissions, and tests before production use.
-
-See [INSTALL.md](INSTALL.md) for setup notes, and [LICENSE-NOTICE.md](LICENSE-NOTICE.md) for third-party licensing cautions.
-
-## Security
-
-Treat imported skills and scripts as untrusted until reviewed. Never grant secrets, production write access, or external messaging permissions blindly.
+See [third-party licensing notice](LICENSE-NOTICE.md).
