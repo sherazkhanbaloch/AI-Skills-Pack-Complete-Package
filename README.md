@@ -1,28 +1,34 @@
-# AI Skills Pack — Original Skills & Agents
+# AI Skills Pack — Original AI Skills and Agents
 
-**84 original AI workflows for Muse AI, Claude, ChatGPT and other AI assistants**, published and maintained by **[Muhammad Sheraz](https://github.com/sherazkhanbaloch)**.
+**130 independently authored AI skills and agents for Muse AI, Claude, ChatGPT and custom assistants.**
 
-## Library
+Published and maintained by **[Muhammad Sheraz (@sherazkhanbaloch)](https://github.com/sherazkhanbaloch)**.
 
-- **64 skills** in [skills/](skills/), including SEO, app engineering, security, creative production, analytics, research, ecommerce and automation.
-- **20 agents** in [agents/](agents/) for coordinating multi-step workflows.
-- [Initial catalog](ORIGINAL-CATALOG.md) and [new expansion catalog](EXPANSION-CATALOG.md).
-- [Installation guide](INSTALL.md).
+## Explore
 
-**Library size:** 64 skills + 20 agents = 84 original workflows.
+- **100 skills:** [skills/](skills/)
+- **30 agents:** [agents/](agents/)
+- [Starter catalog](ORIGINAL-CATALOG.md)
+- [First expansion](EXPANSION-CATALOG.md)
+- [Second expansion](EXPANSION-2-CATALOG.md)
+- [Installation guide](INSTALL.md)
 
-## Install
+### Covered fields
+
+SEO, AI evaluation, agent memory, multi-agent orchestration, MCP integrations, retrieval systems, mobile development, infrastructure, incident response, databases, video, podcast, 3D, design, sales, compliance, marketing and publishing.
+
+## Quick start
 
 ```bash
 git clone https://github.com/sherazkhanbaloch/AI-Skills-Pack-Complete-Package.git
 ```
 
-Choose an individual `skills/<name>/SKILL.md` or `agents/<name>/SKILL.md` and follow the host platform's supported import mechanism. Cloning does not install skills automatically.
+Select one folder under `skills/` or `agents/` and follow the [platform-specific installation guide](INSTALL.md). Cloning alone does not install skills automatically.
 
-## Originality and safety
+## Provenance and compatibility
 
-This collection consists of newly authored workflows informed by broad subject categories in the supplied ZIP, not redistributed source files. No automatic execution or universal compatibility is claimed. Review required tools and permissions before use.
+These are newly authored workflows based on broad subject areas identified in the supplied ZIP, not copies of its original third-party skill files. Individual workflows may need adaptation and testing for specific AI platforms. Review tool permissions and applicable rights before deployment.
 
-## Topics
+## Search topics
 
-AI skills, AI agents, Claude skills, ChatGPT skills, Muse AI, SEO skills, programmatic SEO, technical SEO, React Native, mobile app development, security automation, video production, animation agents, marketing agents, research agents.
+AI agent skills, ChatGPT skills, Claude skills, Muse AI, agent orchestration, SEO automation, software engineering agents, marketing AI, AI evaluation, MCP tools, RAG, AI workflow templates.
