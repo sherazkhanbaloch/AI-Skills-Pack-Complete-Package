@@ -1,34 +1,35 @@
-# AI Skills Pack — Original AI Skills and Agents
+# AI Skills Pack — Original AI Agents and Skills
 
-**130 independently authored AI skills and agents for Muse AI, Claude, ChatGPT and custom assistants.**
+**250 original agent and skill workflows for ChatGPT, Claude, Muse AI and custom AI assistants.**
 
-Published and maintained by **[Muhammad Sheraz (@sherazkhanbaloch)](https://github.com/sherazkhanbaloch)**.
+Maintained and published by **[Muhammad Sheraz (@sherazkhanbaloch)](https://github.com/sherazkhanbaloch)**.
 
-## Explore
+## Repository contents
 
-- **100 skills:** [skills/](skills/)
-- **30 agents:** [agents/](agents/)
+- **180 skills** in [skills/](skills/)
+- **70 coordinating agents** in [agents/](agents/)
+- [Agent-to-skill directory](AGENT-DIRECTORY.md) — latest 40 agents and 80 related skills
 - [Starter catalog](ORIGINAL-CATALOG.md)
 - [First expansion](EXPANSION-CATALOG.md)
 - [Second expansion](EXPANSION-2-CATALOG.md)
 - [Installation guide](INSTALL.md)
 
-### Covered fields
-
-SEO, AI evaluation, agent memory, multi-agent orchestration, MCP integrations, retrieval systems, mobile development, infrastructure, incident response, databases, video, podcast, 3D, design, sales, compliance, marketing and publishing.
-
-## Quick start
+## Installation
 
 ```bash
 git clone https://github.com/sherazkhanbaloch/AI-Skills-Pack-Complete-Package.git
 ```
 
-Select one folder under `skills/` or `agents/` and follow the [platform-specific installation guide](INSTALL.md). Cloning alone does not install skills automatically.
+Choose a relevant `skills/<name>/SKILL.md` or `agents/<name>/SKILL.md` folder, review it, and import it using your agent platform's supported mechanism. Cloning the repository alone does not install skills.
 
-## Provenance and compatibility
+## Coverage
 
-These are newly authored workflows based on broad subject areas identified in the supplied ZIP, not copies of its original third-party skill files. Individual workflows may need adaptation and testing for specific AI platforms. Review tool permissions and applicable rights before deployment.
+Agent orchestration, AI evaluation, memory, RAG, AI safety, SEO, content, marketing, engineering, DevOps, mobile apps, data science, business analytics, finance, customer support, sales, video, animation, 3D, audio, publishing and ecommerce.
 
-## Search topics
+## Provenance
 
-AI agent skills, ChatGPT skills, Claude skills, Muse AI, agent orchestration, SEO automation, software engineering agents, marketing AI, AI evaluation, MCP tools, RAG, AI workflow templates.
+These are independently authored instructions based on general capability areas observed in the uploaded archive. The original third-party source files are not redistributed or mechanically paraphrased. These are workflow templates, not certified integrations; test compatibility and enforce authorization for real-world actions.
+
+## Search keywords
+
+AI agent skills, ChatGPT skills, Claude skills, Muse AI agents, agentic AI, AI automation, multi-agent workflows, SEO agents, video agents, AI engineering, skill library.
