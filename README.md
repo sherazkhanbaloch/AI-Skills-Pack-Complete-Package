@@ -1,30 +1,38 @@
 # AI Skills Pack — Original AI Agents and Skills
 
-**325 independently authored AI agent and skill workflows for ChatGPT, Claude, Muse AI and other assistants.**
+**349 independently authored AI skills and agent workflows for ChatGPT, Claude, Muse AI and other assistants.**
 
 Maintained and published by **[Muhammad Sheraz (@sherazkhanbaloch)](https://github.com/sherazkhanbaloch)**.
 
 ## Repository contents
 
-- **230 skills** in [skills/](skills/)
-- **95 coordinating agents** in [agents/](agents/)
-- [Latest specialist agents and linked skills](SPECIALIST-AGENTS-CATALOG.md)
-- [Previous agent directory](AGENT-DIRECTORY.md)
-- [Starter catalog](ORIGINAL-CATALOG.md), [first expansion](EXPANSION-CATALOG.md), [second expansion](EXPANSION-2-CATALOG.md)
+- **246 skills** in [skills/](skills/)
+- **103 coordinating agents** in [agents/](agents/)
+- [Eight ecosystem management agents](ECOSYSTEM-AGENTS.md)
+- [Previous specialist agents](SPECIALIST-AGENTS-CATALOG.md)
+- [Agent directory](AGENT-DIRECTORY.md)
 - [Installation guide](INSTALL.md)
 
-## New specializations
+## Quality infrastructure
 
-AutoGPT-style loops, CrewAI teams, LangChain, LlamaIndex, code-first agents SDKs, capability registries, computer-use agents, Azure AI, Microsoft 365, Gemini, clinical evidence, healthcare governance, ISO 27001, quality management, risk management, XR, original stick-figure video, job applications, productivity and approvals.
+- [Static validator](tools/validate_skills.py): checks skill names, metadata and local links.
+- [Catalog generator](tools/build_catalog.py): builds a searchable JSON manifest.
+- [GitHub Actions](.github/workflows/validate-skills.yml): validates on pushes and pull requests, runs smoke tests, and uploads a generated catalog artifact.
+- [Smoke tests](tests/test_repository.py): checks basic catalog metadata integrity.
+
+The validation workflow is newly added and has **not yet been observed passing in GitHub Actions**. It performs structural checks, not full security certification or runtime compatibility testing. A one-command cross-platform installer is not yet implemented.
 
 ## Quick start
 
 ```bash
 git clone https://github.com/sherazkhanbaloch/AI-Skills-Pack-Complete-Package.git
+cd AI-Skills-Pack-Complete-Package
+python tools/validate_skills.py
+python tools/build_catalog.py
 ```
 
-Select the relevant `skills/<name>/SKILL.md` or `agents/<name>/SKILL.md`, review its instructions, and import using your AI platform's supported method. Cloning does not install automatically.
+Choose a `skills/<name>/SKILL.md` or `agents/<name>/SKILL.md` and import using the host platform's supported method. Cloning alone does not install skills.
 
-## Provenance and compatibility
+## Provenance
 
-These are original workflow templates based on broad subject areas identified in the supplied ZIP, not copies of its third-party skill files. They do not install SDKs, grant credentials or guarantee runtime compatibility. Verify integrations and obtain approval before consequential actions.
+The instructions are independently authored workflow templates based on broad subject categories in the supplied archive, not copies of third-party source files. Platform integrations, tool permissions and runtime behavior require separate verification.
