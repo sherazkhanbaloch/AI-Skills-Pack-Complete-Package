@@ -1,72 +1,55 @@
-# Complete AI Skills Pack — Installation Guide
+# Installation — Muse AI, Claude, ChatGPT and other agents
 
-**Maintainer:** Muhammad Sheraz ([@sherazkhanbaloch](https://github.com/sherazkhanbaloch)).
-
-## 1. Download
+## Get the repository
 
 ```bash
 git clone https://github.com/sherazkhanbaloch/AI-Skills-Pack-Complete-Package.git
 cd AI-Skills-Pack-Complete-Package
 ```
 
-Or choose **Code → Download ZIP** on GitHub. **Important:** The complete skills source has not yet been uploaded to this repository, so cloning it currently downloads only published documentation. The prepared full archive is available separately.
+## Select a skill or agent
 
-## 2. Find a skill
+Browse [ORIGINAL-CATALOG.md](ORIGINAL-CATALOG.md). Every original skill lives at `skills/<name>/SKILL.md`; every coordinating agent lives at `agents/<name>/SKILL.md`. Copy **only the chosen directory** into the destination platform's supported skills directory or import interface.
 
-After the full pack is imported, browse `SKILLS-CATALOG.md` or `skills-catalog.json`. Each skill should have a `SKILL.md` entrypoint, potentially alongside `scripts/`, `references/`, and `assets/`. Read its requirements and check references before installing.
+## Claude Code
 
-macOS/Linux: `find . -name SKILL.md -type f`
-
-Windows PowerShell: `Get-ChildItem -Recurse -Filter SKILL.md`
-
-## 3. Claude / Claude Code
-
-Use the Skills import workflow supported by your Claude product. For Claude Code setups supporting project skills under `.claude/skills/`, copy a **selected compatible skill directory** there:
+In configurations supporting project skills under `.claude/skills/`, run from the repository root:
 
 ```bash
 mkdir -p /path/to/project/.claude/skills
-cp -R /path/to/pack/SELECTED-SKILL /path/to/project/.claude/skills/
+cp -R skills/seo-site-audit /path/to/project/.claude/skills/
 ```
 
-Replace the paths. Validate metadata, references and dependencies; then test skill discovery.
+Replace the example project path and selected skill. For other Claude products, follow their supported skill import interface.
 
-## 4. ChatGPT
+## ChatGPT
 
-Use the Skills or plugin import capability available in your ChatGPT environment. Import a validated individual skill package when supported. A repository URL alone does not install it, and some configurations may not support custom skill uploads.
+Where custom skill upload is supported, package a single selected skill folder and import through the available Skills or plugin interface. Availability varies by environment. A repository link is not an automatic installer.
 
-## 5. Muse AI
+## Muse AI
 
-A Muse AI runtime needs a compatible loader or adapter. Index `SKILL.md` files; select relevant skills per task; load references on demand; map tool dependencies; require permission for external actions; and test in isolation. Do not assume a native Muse AI installation path without verifying the runtime.
+Muse AI needs a runtime-specific skill loader. Configure it to index `skills/*/SKILL.md` and `agents/*/SKILL.md`, choose tasks by metadata descriptions, and load only selected instructions. Map supported tools explicitly; require human approval for sending, publishing, account changes and other external effects.
 
-## 6. Other agents
+## Other agents
 
-For Codex, Cursor, IDE agents and custom frameworks, consult the target platform's current skills or rules documentation. Translate only selected skills when native `SKILL.md` support is unavailable, preserving attribution and resources.
+If native `SKILL.md` discovery is unavailable, adapt the chosen instructions into the agent's supported rules or prompt format. Preserve the purpose, acceptance checks and permission gates.
 
-## 7. Validate before use
+## Verify installation
 
-- Confirm supported metadata and referenced files.
-- Inspect scripts and external dependencies.
-- Scan for secrets and sensitive data.
-- Verify license and redistribution permissions.
-- Grant minimum permissions; require approval for external actions.
-- Run a representative task and verify output.
+1. Confirm the agent discovers the skill by its frontmatter name and description.
+2. Give it a representative task with test inputs.
+3. Confirm that it follows the workflow and produces the expected deliverable.
+4. Check that it does not claim unexecuted actions or request unnecessary permissions.
+5. Keep the selected skill updated by reviewing repository changes before reimporting.
 
-## 8. Update
+## Troubleshooting
 
-```bash
-git pull --ff-only
-```
+**Not discovered:** Check folder placement, frontmatter and platform-specific configuration.
 
-Review changes before updating production agents.
+**Missing tools:** Provide a compatible integration or use the workflow manually; do not invent results.
 
-## 9. Troubleshooting
+**Unwanted actions:** Remove write permissions and enforce explicit approval gates.
 
-**Not discovered:** Check skill directory, metadata and platform-specific installation location.
+## Authorship and reuse
 
-**Missing resources:** Copy the whole selected directory, not just `SKILL.md`.
-
-**Script failure:** Check runtime, dependencies, permissions and paths.
-
-**Tool unavailable:** Connect the necessary integration or adapt the workflow.
-
-**Licensing:** Repository maintenance by Muhammad Sheraz does not transfer third-party authorship.
+This original collection is published by Muhammad Sheraz. It does not grant rights to any external third-party material; inspect repository license terms before redistribution.
